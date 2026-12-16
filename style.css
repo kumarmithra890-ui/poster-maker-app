@@ -1,0 +1,110 @@
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 18px;
+  font-family: Arial, sans-serif;
+  background: #f3f4fa;
+  color: #222;
+}
+
+header {
+  background: #25234b;
+  color: white;
+  text-align: center;
+  padding: 22px;
+  border-radius: 16px;
+  margin-bottom: 25px;
+}
+
+header h2 {
+  margin: 0;
+  font-size: 26px;
+}
+
+header p {
+  margin-bottom: 0;
+}
+
+main {
+  max-width: 650px;
+  margin: auto;
+}
+
+label {
+  display: block;
+  margin-top: 18px;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+input[type="text"],
+select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background: white;
+  font-size: 16px;
+}
+
+input[type="color"] {
+  width: 100%;
+  height: 48px;
+  border: none;
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: #6256dc;
+}
+
+input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  accent-color: #6256dc;
+}
+
+#poster {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #25234b;
+  color: white;
+  border-radius: 14px;
+  margin: 15px 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+#posterImage {
+  max-width: 85%;
+  max-height: 60%;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+#poster h1,
+#poster p {
+  overflow-wrap: anywhere;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  background: #6256dc;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: bold;
+  margin-top: 15px;
+}

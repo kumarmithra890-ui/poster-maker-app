@@ -1,0 +1,79 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poster Maker App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>🎨 Poster Maker</h2>
+  <p>Create Your Own Design</p>
+</header>
+
+<main>
+  <h2>Create Your Poster</h2>
+
+  <label>Poster Title</label>
+  <input id="posterTitle" type="text" placeholder="Enter poster title">
+
+  <label>Subtitle</label>
+  <input id="posterSubtitle" type="text" placeholder="Enter subtitle">
+
+  <label>Background Colour</label>
+  <input id="bgColor" type="color" value="#25234b">
+
+  <label>Text Colour</label>
+  <input id="textColor" type="color" value="#ffffff">
+
+  <label>Text Alignment</label>
+  <select id="textAlign">
+    <option value="center">Center</option>
+    <option value="left">Left</option>
+    <option value="right">Right</option>
+  </select>
+
+  <label>Title Font Size</label>
+  <input type="range" id="titleSize" min="20" max="70" value="40">
+
+  <label>Subtitle Font Size</label>
+  <input type="range" id="subtitleSize" min="12" max="40" value="20">
+
+  <label>Font Style</label>
+  <select id="fontStyle">
+    <option value="Arial">Arial</option>
+    <option value="Georgia">Georgia</option>
+    <option value="Verdana">Verdana</option>
+    <option value="Courier New">Courier New</option>
+    <option value="Times New Roman">Times New Roman</option>
+  </select>
+
+  <label>Bold</label>
+  <input type="checkbox" id="boldText">
+
+  <label>Italic</label>
+  <input type="checkbox" id="italicText">
+
+  <label>Upload Photo</label>
+  <input id="photoUpload" type="file" accept="image/*">
+
+  <h3>Poster Preview</h3>
+
+  <div id="poster">
+    <img id="posterImage" hidden>
+    <h1 id="previewTitle">Your Title</h1>
+    <p id="previewSubtitle">Your Subtitle</p>
+  </div>
+
+  <button onclick="downloadPoster()">Download Poster</button>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
