@@ -121,3 +121,9 @@ function applyTemplate(type) {
     poster.style.color = "#9a3412";
   }
 }
+function changeFont() {
+  const font = document.getElementById("fontStyle").value;
+  const poster = document.getElementById("poster");
+
+  poster.style.fontFamily = font;
+}

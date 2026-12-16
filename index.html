@@ -57,7 +57,21 @@
 
   <label>Italic</label>
   <input type="checkbox" id="italicText">
-
+<label for="fontStyle">Font Style:</label>
+<select id="fontStyle" onchange="changeFont()">
+  <option value="Arial">Arial</option>
+  <option value="Times New Roman">Times New Roman</option>
+  <option value="Georgia">Georgia</option>
+  <option value="Courier New">Courier New</option>
+  <option value="Verdana">Verdana</option>
+  <option value="Tahoma">Tahoma</option>
+  <option value="Impact">Impact</option>
+  <option value="Comic Sans MS">Comic Sans MS</option>
+  <option value="cursive">Cursive</option>
+  <option value="monospace">Monospace</option>
+  <option value="fantasy">Fantasy</option>
+  <option value="Trebuchet MS">Trebuchet MS</option>
+</select>
   <label>Upload Photo</label>
   <input id="photoUpload" type="file" accept="image/*">
   <h3>Ready-made Templates</h3>

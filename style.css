@@ -144,3 +144,13 @@ button {
 .template-options button:hover {
   background: #483dca;
 }
+#fontStyle {
+  padding: 10px;
+  width: 100%;
+  border: 2px solid #6c63ff;
+  border-radius: 8px;
+  font-size: 16px;
+  margin: 10px 0;
+  background: white;
+  cursor: pointer;
+}
