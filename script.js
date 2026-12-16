@@ -85,3 +85,17 @@ function downloadPoster() {
     alert("Download failed. Please try again.");
   });
 }
+
+function addSticker(sticker) {
+  const poster = document.getElementById("poster");
+
+  const newSticker = document.createElement("span");
+  newSticker.textContent = sticker;
+
+  newSticker.style.fontSize = "35px";
+  newSticker.style.margin = "8px";
+  newSticker.style.display = "inline-block";
+
+  poster.appendChild(newSticker);
+}
+
