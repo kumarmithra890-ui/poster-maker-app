@@ -98,4 +98,26 @@ function addSticker(sticker) {
 
   poster.appendChild(newSticker);
 }
+function applyTemplate(type) {
+  const poster = document.getElementById("poster");
 
+  if (type === "birthday") {
+    poster.style.background = "#ffe0ec";
+    poster.style.color = "#d63384";
+  }
+
+  else if (type === "business") {
+    poster.style.background = "#dbeafe";
+    poster.style.color = "#1e40af";
+  }
+
+  else if (type === "sale") {
+    poster.style.background = "#ffdddd";
+    poster.style.color = "#dc2626";
+  }
+
+  else if (type === "festival") {
+    poster.style.background = "#fff0c2";
+    poster.style.color = "#9a3412";
+  }
+}
