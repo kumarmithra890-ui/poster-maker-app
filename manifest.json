@@ -1,0 +1,10 @@
+
+{
+  "name": "Poster Maker",
+  "short_name": "Poster Maker",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6c63ff",
+  "orientation": "portrait"
+}

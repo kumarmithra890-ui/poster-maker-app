@@ -127,3 +127,10 @@ function changeFont() {
 
   poster.style.fontFamily = font;
 }
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .then(() => console.log("App Ready!"))
+      .catch(error => console.log(error));
+  });
+}
